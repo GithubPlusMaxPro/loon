@@ -25,6 +25,11 @@ DOMAIN-SUFFIX, binancezh.net
 DOMAIN-SUFFIX, binancezh.pro
 DOMAIN-SUFFIX, binancezh.sh
 DOMAIN-SUFFIX, binancezh.top
+DOMAIN-SUFFIX,binancefuture.com
+DOMAIN-SUFFIX,bnappzh.co
+DOMAIN-SUFFIX,bnbzh.ac
+DOMAIN-SUFFIX,bntrace.com
+DOMAIN-SUFFIX,saasexch.cc
 
 # API
 DOMAIN-SUFFIX, binanceapi.com
@@ -36,7 +41,7 @@ DOMAIN-SUFFIX, saasexch.io
 DOMAIN-SUFFIX, appsflayer.com
 
 # Related Domains
-DOMAIN, addfd325e6e3.cdn4.forter.com,
+DOMAIN, addfd325e6e3.cdn4.forter.com
 DOMAIN, crt.r2m01.amazontrust.com 
 DOMAIN, crt.rootca1.amazontrust.com 
 DOMAIN, crt.rootg2.amazontrust.com 
