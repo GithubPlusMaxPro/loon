@@ -1,64 +1,82 @@
-DOMAIN-SUFFIX, binance.cc
-DOMAIN-SUFFIX, binance.charity
-DOMAIN-SUFFIX, binance.cloud
-DOMAIN-SUFFIX, binance.co
-DOMAIN-SUFFIX, binance.com
-DOMAIN-SUFFIX, binance.info
-DOMAIN-SUFFIX, binance.me
-DOMAIN-SUFFIX, binance.net
-DOMAIN-SUFFIX, binance.org
-DOMAIN-SUFFIX, binance.us
-DOMAIN-SUFFIX, binance.vision
-DOMAIN-SUFFIX, binancecnt.com
-DOMAIN-SUFFIX, binancezh.be
-DOMAIN-SUFFIX, binancezh.biz
-DOMAIN-SUFFIX, binancezh.cc
-DOMAIN-SUFFIX, binancezh.co
-DOMAIN-SUFFIX, binancezh.com
-DOMAIN-SUFFIX, binancezh.info
-DOMAIN-SUFFIX, binancezh.ink
-DOMAIN-SUFFIX, binancezh.kim
-DOMAIN-SUFFIX, binancezh.link
-DOMAIN-SUFFIX, binancezh.live
-DOMAIN-SUFFIX, binancezh.mobi
-DOMAIN-SUFFIX, binancezh.net
-DOMAIN-SUFFIX, binancezh.pro
-DOMAIN-SUFFIX, binancezh.sh
-DOMAIN-SUFFIX, binancezh.top
-DOMAIN-SUFFIX,binancefuture.com
-DOMAIN-SUFFIX,bnappzh.co
-DOMAIN-SUFFIX,bnbzh.ac
-DOMAIN-SUFFIX,bntrace.com
-DOMAIN-SUFFIX,saasexch.cc
+# 名称：Binance 币安分流规则
+# 上游：https://github.com/v2fly/domain-list-community/blob/master/data/binance
+# 规则总数：53
+# v2fly 规则：45
+# 自定义补充：8
+
+# ==================== v2fly 官方规则 ====================
+
+# 币安主站及备用域名
+DOMAIN-SUFFIX,binance.cc
+DOMAIN-SUFFIX,binance.charity
+DOMAIN-SUFFIX,binance.cloud
+DOMAIN-SUFFIX,binance.co
+DOMAIN-SUFFIX,binance.com
+DOMAIN-SUFFIX,binance.info
+DOMAIN-SUFFIX,binance.me
+DOMAIN-SUFFIX,binance.net
+DOMAIN-SUFFIX,binance.org
+DOMAIN-SUFFIX,binance.us
+DOMAIN-SUFFIX,binance.vision
+DOMAIN-SUFFIX,binancecnt.com
 DOMAIN-SUFFIX,binanceru.net
+
+# 币安中文站及备用域名
+DOMAIN-SUFFIX,binancezh.be
+DOMAIN-SUFFIX,binancezh.biz
+DOMAIN-SUFFIX,binancezh.cc
+DOMAIN-SUFFIX,binancezh.co
+DOMAIN-SUFFIX,binancezh.com
+DOMAIN-SUFFIX,binancezh.info
+DOMAIN-SUFFIX,binancezh.ink
+DOMAIN-SUFFIX,binancezh.kim
+DOMAIN-SUFFIX,binancezh.link
+DOMAIN-SUFFIX,binancezh.live
+DOMAIN-SUFFIX,binancezh.mobi
+DOMAIN-SUFFIX,binancezh.net
+DOMAIN-SUFFIX,binancezh.pro
+DOMAIN-SUFFIX,binancezh.sh
+DOMAIN-SUFFIX,binancezh.top
+
+# 接口服务及静态资源
+DOMAIN-SUFFIX,binanceapi.com
 DOMAIN-SUFFIX,bmwweb.solutions
 DOMAIN-SUFFIX,bnappweb.black
 DOMAIN-SUFFIX,bnbchain.org
+DOMAIN-SUFFIX,bnbstatic.com
 DOMAIN-SUFFIX,bntrace.com
 DOMAIN-SUFFIX,bsappapi.cc
 DOMAIN-SUFFIX,bsappapi.com
 DOMAIN-SUFFIX,bscdnweb.com
 DOMAIN-SUFFIX,nftstatic.com
+
+# 交易平台服务
 DOMAIN-SUFFIX,saasexch.cc
 DOMAIN-SUFFIX,saasexch.co
+DOMAIN-SUFFIX,saasexch.com
 DOMAIN-SUFFIX,saasexch.info
+DOMAIN-SUFFIX,saasexch.io
+
+# AppsFlyer 应用分析服务
 DOMAIN,zftksc.cdn-settings.appsflyersdk.com
 DOMAIN,zftksc.launches.appsflyersdk.com
 
-# API
-DOMAIN-SUFFIX, binanceapi.com
-DOMAIN-SUFFIX, bnbstatic.com
+# ==================== 自定义补充规则 ====================
+# 来源：GithubPlusMaxPro
+# 以下规则未被 v2fly 收录，当前有效性尚未全部验证
 
-# saas
-DOMAIN-SUFFIX, saasexch.com
-DOMAIN-SUFFIX, saasexch.io
-DOMAIN-SUFFIX, appsflayer.com
+# 币安备用域名
+DOMAIN-SUFFIX,binancefuture.com
+DOMAIN-SUFFIX,bnappzh.co
+DOMAIN-SUFFIX,bnbzh.ac
 
-# Related Domains
+# Forter 风控服务
 DOMAIN,addfd325e6e3.cdn4.forter.com
-DOMAIN,d3sknckuh1o9tg.cloudfront.net
 DOMAIN,b2d8207c-e08a-45cd-bc97-268da85016d2-addfd325e6e3.cdn.forter.com
+
+# CloudFront 动态配置服务
+DOMAIN,d3sknckuh1o9tg.cloudfront.net
+
+# AWS 负载均衡及 WebSocket 服务
 DOMAIN,bin-prod-new-websocket-alb-1463526464.ap-northeast-1.elb.amazonaws.com
 DOMAIN,aad90d5c0e88c4b4285bd912f64d970d-1403944741.ap-northeast-1.elb.amazonaws.com
-
-
