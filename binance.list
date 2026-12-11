@@ -62,8 +62,7 @@ DOMAIN,zftksc.cdn-settings.appsflyersdk.com
 DOMAIN,zftksc.launches.appsflyersdk.com
 
 # ==================== 自定义补充规则 ====================
-# 来源：GithubPlusMaxPro
-# 以下规则未被 v2fly 收录，当前有效性尚未全部验证
+# 以下规则未被 v2fly 收录
 
 # 币安备用域名
 DOMAIN-SUFFIX,binancefuture.com
